@@ -1,0 +1,8 @@
+* text=auto
+*.ts text eol=lf
+*.mjs text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+# Runtime verification pins these upstream files by their exact bytes.
+vendor/** -text
