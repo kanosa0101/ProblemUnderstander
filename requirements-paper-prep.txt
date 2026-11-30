@@ -1,0 +1,4 @@
+pymupdf==1.28.2
+pymupdf4llm==1.28.2
+pypdf==6.18.1
+pillow==12.2.0
